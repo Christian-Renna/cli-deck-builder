@@ -1,0 +1,14 @@
+name,type,cost,power,vp,draw,count,destroy
+Kid Flash,Hero,2,0,1,1,4,0
+Supergirl,Hero,4,2,1,0,2,0
+Catwoman,Hero,2,2,1,0,3,0
+Doomsday,Villain,6,4,2,0,2,0
+Super Strength,Super Power,7,5,2,0,3,0
+Super Speed,Super Power,3,0,1,1,4,0
+Batmobile,Equipment,2,1,1,1,3,0
+Heat Vision,Super Power,6,3,2,1,3,1
+Power Ring,Equipment,3,2,1,0,3,0
+Green Arrow,Hero,3,2,1,0,3,0
+Riddler,Villain,3,1,1,0,3,0
+Bane,Villain,4,2,1,0,3,1
+Zatanna,Hero,4,2,1,0,3,1
