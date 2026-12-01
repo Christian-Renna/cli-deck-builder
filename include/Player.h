@@ -14,6 +14,7 @@ public:
     int playHand(bool interactive);
     void endTurn();
     int score() const;
+    void showStats() const;
 };
 
 
