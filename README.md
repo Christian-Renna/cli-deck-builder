@@ -114,4 +114,4 @@ card effects and superhero abilities are simplified. weaknesses exist but arent 
 
 ## Demo
 
-video link: 
+[Video walkthrough](https://youtu.be/ng2m8kEAgk8)
