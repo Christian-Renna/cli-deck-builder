@@ -52,6 +52,10 @@ void Game::run() {
             int choice; char extra;
             if (!(parser >> choice) || parser >> extra) { std::cout << "Invalid choice.\n"; continue; } // check valid integer
             if (choice == 0) break; // end turn
+            if (choice == 8) {
+                player.showStats();
+                continue; // return to buying menu
+            }
             Card card;
             if (choice >= 1 && choice <= static_cast<int>(lineup.size())) card = lineup[choice - 1]; // buy lineup card
             else if (choice == 6 && !kicks.empty()) card = kicks.back(); // buy kick
