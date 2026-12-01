@@ -58,3 +58,12 @@ bool Player::destroyCard() {
     pile.erase(pile.begin() + index); //poof gane
     return true;
 }
+void Player::showStats() const {
+    std::cout << "\n=== Deck Statistics ===\n";
+    std::cout << "Deck: " << deck.size() << '\n';
+    std::cout << "Discard: " << discard.size() << '\n';
+    std::cout << "Hand: " << hand.size() << '\n';
+    std::cout << "Played: " << played.size() << '\n';
+    std::cout << "Total cards: " << deck.size() + discard.size() + hand.size() + played.size() << '\n';
+    std::cout << "Total VP: " << score() << '\n';
+}
