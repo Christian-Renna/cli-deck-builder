@@ -44,6 +44,7 @@ void Game::run() {
             }
             if (!kicks.empty()) std::cout << "6) Kick [cost 3] (" << kicks.size() << " left)\n"; // display kicks
             if (!villains.empty()) std::cout << "7) " << villains.back().name << " [cost " << villains.back().cost << "]\n"; // display top villain
+            std::cout << "8) Deck statistics\n";
             std::cout << "0) End turn | q) Quit\nChoice: ";
             std::string input;
             if (!std::getline(std::cin, input) || input == "q") { finished = true; break; } // quit game
